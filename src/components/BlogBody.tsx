@@ -6,6 +6,7 @@ type Source = { url: string; title: string; publisher?: string; note?: string };
 
 type Block =
     | { type: 'h2' | 'h3' | 'p' | 'quote'; text: string }
+    | { type: 'img'; alt: string; src: string; credit?: string }
     | { type: 'ul'; items: string[] }
     | { type: 'source'; sources: Source[] };
 
@@ -36,6 +37,9 @@ function parseBlocks(md: string): Block[] {
         .map((chunk) => chunk.trim())
         .filter(Boolean)
         .map((chunk): Block => {
+            // ![説明](画像のURL "出典のURL") の1行は画像にする（出典は省略できる）
+            const img = chunk.match(/^!\[([^\]]*)\]\((\S+?)(?:\s+"(https?:\/\/[^"]+)")?\)$/);
+            if (img) return { type: 'img', alt: img[1], src: img[2], credit: img[3] };
             if (chunk.startsWith('### ')) return { type: 'h3', text: chunk.slice(4).trim() };
             if (chunk.startsWith('## ')) return { type: 'h2', text: chunk.slice(3).trim() };
             const lines = chunk.split('\n');
@@ -130,6 +134,18 @@ export default function BlogBody({ body, classNames }: { body: string; className
         <>
             {parseBlocks(body).map((block, i) => {
                 switch (block.type) {
+                    case 'img':
+                        return (
+                            <figure key={i} className="my-8">
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img src={block.src} alt={block.alt} loading="lazy" className="w-full max-h-[460px] rounded-2xl object-cover" />
+                                {block.credit && (
+                                    <figcaption className="mt-1 text-right text-xs opacity-70">
+                                        写真：<a href={block.credit} target="_blank" rel="noopener noreferrer" className="underline">Unsplash</a>
+                                    </figcaption>
+                                )}
+                            </figure>
+                        );
                     case 'h2':
                         return <h2 key={i} className={classNames.h2}>{renderInline(block.text)}</h2>;
                     case 'h3':

@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { locales, Locale } from '@/locales';
 import { localizePath } from '@/lib/locale-path';
 import { JA_ONLY, generateLocalizedMetadata, SITE_URL } from '@/lib/seo';
-import { posts, getPost, formatBlogDate } from '@/lib/blog';
+import { posts, getPost, formatBlogDate, blogImages, bodyWithImage } from '@/lib/blog';
 import BlogBody from '@/components/BlogBody';
 
 type Params = { lang: string; slug: string };
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
         lang,
         path: `/blog/${post.slug}`,
         type: 'article',
+        image: blogImages[post.slug] ? `${SITE_URL}${blogImages[post.slug].eyecatch}` : undefined,
         availableLocales: JA_ONLY,
     });
 }
@@ -43,6 +44,7 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
         inLanguage: 'ja',
         keywords: post.tags.join(','),
         mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
+        ...(blogImages[post.slug] ? { image: `${SITE_URL}${blogImages[post.slug].eyecatch}` } : {}),
         author: { '@type': 'Person', name: post.author.name, jobTitle: post.author.role, url: post.author.url },
         publisher: { '@type': 'Organization', name: '株式会社Garoop', url: 'https://garoop.jp' },
     };
@@ -59,7 +61,11 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
                         {formatBlogDate(post.publishedAt)}
                     </time>
                     <h1 className="mt-3 text-2xl sm:text-3xl font-bold leading-snug text-slate-100">{post.title}</h1>
-                    <p className="mt-4 text-sm text-slate-400">
+                    <p className="mt-4 flex items-center gap-2 text-sm text-slate-400">
+                        {post.author.name === '山下大貴' && (
+                            // eslint-disable-next-line @next/next/no-img-element
+                            <img src="/images/blog/yamashita.webp" alt="" width={32} height={32} className="h-8 w-8 rounded-full object-cover" />
+                        )}
                         寄稿：{post.author.name}（{post.author.role}）
                     </p>
                     <div className="mt-4 flex flex-wrap gap-2">
@@ -70,9 +76,13 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
                         ))}
                     </div>
                 </header>
+                {blogImages[post.slug] && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={blogImages[post.slug].eyecatch} alt={post.title} width={1280} height={670} fetchPriority="high" className="mb-10 w-full h-auto rounded-2xl" />
+                )}
                 <div className="space-y-6 leading-relaxed">
                     <BlogBody
-                        body={post.body}
+                        body={bodyWithImage(post)}
                         classNames={{
                             h2: 'mt-10 text-xl font-bold text-slate-100 border-l-4 border-slate-700 pl-3',
                             h3: 'mt-6 text-lg font-bold text-slate-100',

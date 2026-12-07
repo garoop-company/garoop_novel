@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { locales, Locale } from '@/locales';
 import { localizePath } from '@/lib/locale-path';
 import { JA_ONLY, generateLocalizedMetadata, SITE_URL } from '@/lib/seo';
-import { posts, formatBlogDate } from '@/lib/blog';
+import { posts, formatBlogDate, blogImages } from '@/lib/blog';
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
     const { lang: rawLang } = await params;
@@ -52,6 +52,10 @@ export default async function BlogListPage({ params }: { params: Promise<{ lang:
                             href={localizePath(`/blog/${post.slug}`, lang)}
                             className="block bg-slate-900/70 rounded-2xl shadow-sm border border-slate-700 p-6 sm:p-8 transition-all hover:shadow-md"
                         >
+                            {blogImages[post.slug] && (
+                                // eslint-disable-next-line @next/next/no-img-element
+                                <img src={blogImages[post.slug].eyecatch} alt="" width={1280} height={670} loading="lazy" className="mb-4 w-full h-auto rounded-xl" />
+                            )}
                             <time dateTime={post.publishedAt} className="text-xs font-bold tracking-widest text-slate-400">
                                 {formatBlogDate(post.publishedAt)}
                             </time>

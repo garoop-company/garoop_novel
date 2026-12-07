@@ -1,5 +1,8 @@
 import type { BlogPost } from './types';
 import { POSTS } from './posts';
+import { blogImages } from './images';
+
+export { blogImages } from './images';
 
 export type { BlogPost } from './types';
 
@@ -16,4 +19,15 @@ export function getPost(slug: string): BlogPost | undefined {
 export function formatBlogDate(date: string): string {
     const [y, m, d] = date.split('-').map(Number);
     return `${y}年${m}月${d}日`;
+}
+
+/** 本文の真ん中あたりの ## 見出しの前に、images.ts の本文の画像を差し込んだ Markdown を返す */
+export function bodyWithImage(post: BlogPost): string {
+    const inline = blogImages[post.slug]?.inline;
+    if (!inline) return post.body;
+    const heads = [...post.body.matchAll(/^## /gm)];
+    const at = heads[inline.at]?.index;
+    if (at === undefined) return post.body;
+    const credit = inline.credit ? ` "${inline.credit}"` : '';
+    return `${post.body.slice(0, at)}![${inline.alt}](${inline.src}${credit})\n\n${post.body.slice(at)}`;
 }
