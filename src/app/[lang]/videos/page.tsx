@@ -2,7 +2,7 @@ import Link from 'next/link';
 import GaLink from '@/components/GaLink';
 import { fetchJson, VIDEOS_INDEX_PATH } from '@/lib/data-source';
 import { locales, Locale } from '@/locales';
-import { generateLocalizedMetadata, JA_ONLY } from '@/lib/seo';
+import { generateLocalizedMetadata, JA_ONLY, ogImage } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang: rawLang } = await params;
@@ -12,6 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     description: '厳選された動画コンテンツをお楽しみください。Garoop Novel がおすすめする動画の一覧です。',
     lang,
     path: '/videos',
+    image: ogImage('videos'),
     availableLocales: JA_ONLY,
   });
 }

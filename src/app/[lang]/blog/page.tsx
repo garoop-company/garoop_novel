@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { locales, Locale } from '@/locales';
 import { localizePath } from '@/lib/locale-path';
-import { JA_ONLY, generateLocalizedMetadata, SITE_URL } from '@/lib/seo';
+import { JA_ONLY, generateLocalizedMetadata, SITE_URL, ogImage } from '@/lib/seo';
 import { posts, formatBlogDate, blogImages } from '@/lib/blog';
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
@@ -13,6 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         description: 'Garoop Novelのブログ。生成AI・物語・小説のニュースから、代表・山下大貴が考えたことを書いています。',
         lang,
         path: '/blog',
+        image: ogImage('blog'),
         availableLocales: JA_ONLY,
     });
 }

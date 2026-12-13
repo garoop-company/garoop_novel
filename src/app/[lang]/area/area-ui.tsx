@@ -1,12 +1,13 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { SITE_URL } from '@/lib/seo';
+import { SITE_URL, ogImage, ogImageEntry } from '@/lib/seo';
 import { toJsonLd } from '@/lib/area/content';
 
 /** 地域ページは日本語だけなので、hreflang を付けず canonical だけにする */
-const OG_IMAGE = 'https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-novel-1200x630.png';
+const OG_IMAGE = ogImage('area');
 
 export function areaMetadata({ title, description, url }: { title: string; description: string; url: string }): Metadata {
+    const image = ogImageEntry(OG_IMAGE, title);
     return {
         title,
         description,
@@ -19,13 +20,13 @@ export function areaMetadata({ title, description, url }: { title: string; descr
             siteName: 'Garoop Novel',
             locale: 'ja_JP',
             type: 'website',
-            images: [{ url: OG_IMAGE, alt: title }],
+            images: [image],
         },
         twitter: {
             card: 'summary_large_image',
             title,
             description,
-            images: [OG_IMAGE],
+            images: [image],
         },
     };
 }

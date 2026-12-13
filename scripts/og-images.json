@@ -1,0 +1,287 @@
+{
+  "out": "../public/og",
+  "logo": {
+    "icon": "../public/icon-512.png",
+    "text": "Garoop Novel",
+    "from": "#c8862a",
+    "to": "#e0a84a"
+  },
+  "images": [
+    {
+      "slug": "home",
+      "bg": "#f7e8c8",
+      "accent": "#a8661c",
+      "kicker": "GAROOP NOVEL",
+      "title": "AIが綴る物語",
+      "sub": "坂の街と、机の灯りと、\nページをめくる指先のための\n小さな文庫",
+      "url": "novel.garoop.jp",
+      "bubble": "おはなし よもう！",
+      "extras": [
+        {
+          "img": "hatch-pet:mimiru",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:coamo",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:penpoyo",
+          "h": 100,
+          "x": 700,
+          "y": 470
+        },
+        {
+          "img": "hatch-pet:rakopi",
+          "h": 100,
+          "x": 1085,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "novels",
+      "bg": "#f3e3cf",
+      "accent": "#9a5a2a",
+      "kicker": "TONIGHT'S SHELF",
+      "title": "今宵の書架",
+      "sub": "生成AIが綴った小説が\nずらりと並ぶ本棚\n気になる一冊をどうぞ",
+      "url": "novel.garoop.jp/novels",
+      "bubble": "どれから よむ？",
+      "extras": [
+        {
+          "img": "hatch-pet:fenemimi",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:moyarin",
+          "h": 100,
+          "x": 1085,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "dramas",
+      "bg": "#e3e1ef",
+      "accent": "#5a4a9a",
+      "kicker": "DRAMA",
+      "title": "ドラマ劇場",
+      "sub": "ガルちゃん主演の本格スパイ劇\n「スパイ・ガルーン」を\nアニメーションで楽しもう",
+      "url": "novel.garoop.jp/dramas",
+      "bubble": "ミッション かいし！",
+      "extras": [
+        {
+          "img": "hatch-pet:garuchan-spy",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:nyacoco",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:reopon",
+          "h": 100,
+          "x": 700,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "videos",
+      "bg": "#ffe3dc",
+      "accent": "#d0533a",
+      "kicker": "FEATURED VIDEOS",
+      "title": "厳選動画",
+      "sub": "Garoop Novel が\nおすすめする動画を\nまとめてお届けします",
+      "url": "novel.garoop.jp/videos",
+      "bubble": "いっしょに みよう！",
+      "extras": [
+        {
+          "img": "hatch-pet:pochimaru",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:quokoro",
+          "h": 100,
+          "x": 700,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "hatch-pets",
+      "bg": "#ffe6ef",
+      "accent": "#d94c82",
+      "kicker": "HATCH PETS",
+      "title": "ハッチペット",
+      "sub": "ガルちゃんたちが動き出す\n待機・ジャンプ・手をふる…\n動きを楽しむアニメ図鑑",
+      "url": "novel.garoop.jp/hatch-pets",
+      "bubble": "なかまが いっぱい！",
+      "extras": [
+        {
+          "img": "hatch-pet:panmaru",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:uparuru",
+          "h": 95,
+          "x": 1075,
+          "y": 305
+        },
+        {
+          "img": "hatch-pet:okapipi",
+          "h": 105,
+          "x": 700,
+          "y": 470
+        },
+        {
+          "img": "hatch-pet:senmaru",
+          "h": 100,
+          "x": 1080,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "blog",
+      "bg": "#e4f1f7",
+      "accent": "#2a7fa8",
+      "kicker": "BLOG",
+      "title": "ブログ",
+      "sub": "生成AI・物語・小説の\nニュースや、代表が\n考えたことを書いています",
+      "url": "novel.garoop.jp/blog",
+      "bubble": "よんでみてね！",
+      "extras": [
+        {
+          "img": "hatch-pet:suzupi",
+          "h": 100,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:kawarun",
+          "h": 100,
+          "x": 1085,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "faq",
+      "bg": "#ece4f5",
+      "accent": "#7a52b8",
+      "kicker": "FAQ",
+      "title": "よくある質問",
+      "sub": "Garoop Novel の\n読み方や使い方について\nよくある質問にお答えします",
+      "url": "novel.garoop.jp/faq",
+      "bubble": "なんでも きいてね！",
+      "extras": [
+        {
+          "img": "hatch-pet:quokoro",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:chikurin",
+          "h": 100,
+          "x": 1085,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "area",
+      "bg": "#e0f2e6",
+      "accent": "#2d8a55",
+      "kicker": "AREA",
+      "title": "地域から探す",
+      "sub": "47都道府県のどこからでも\nブラウザで読める\n生成AIの小説文庫です",
+      "url": "novel.garoop.jp/area",
+      "bubble": "きみの まちは どこ？",
+      "extras": [
+        {
+          "img": "hatch-pet:zomochi",
+          "h": 105,
+          "x": 690,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:tsunomaru",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:kooron",
+          "h": 95,
+          "x": 700,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "bg": "#f5ead8",
+      "accent": "#a8661c",
+      "kicker": "ABOUT",
+      "title": "運営者情報",
+      "sub": "Garoop Novel の目的や\n運営者について\nご紹介します",
+      "url": "novel.garoop.jp/about",
+      "bubble": "よろしくね！",
+      "extras": [
+        {
+          "img": "hatch-pet:bintoro",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:mimiru",
+          "h": 100,
+          "x": 700,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "bg": "#fbe4e0",
+      "accent": "#c4504a",
+      "kicker": "CONTACT",
+      "title": "お問い合わせ",
+      "sub": "Garoop Novel への\nご意見・ご質問は\nこちらからどうぞ",
+      "url": "novel.garoop.jp/contact",
+      "bubble": "おまちしてます！",
+      "extras": [
+        {
+          "img": "hatch-pet:coamo",
+          "h": 105,
+          "x": 1085,
+          "y": 300
+        },
+        {
+          "img": "hatch-pet:penpoyo",
+          "h": 100,
+          "x": 700,
+          "y": 470
+        }
+      ]
+    }
+  ]
+}

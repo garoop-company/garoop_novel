@@ -1,5 +1,5 @@
 import { locales, Locale, getDictionary } from '@/locales';
-import { generateLocalizedMetadata } from '@/lib/seo';
+import { generateLocalizedMetadata, ogImage } from '@/lib/seo';
 import Script from 'next/script';
 import { localizePath } from '@/lib/locale-path';
 
@@ -14,6 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         description: dict.faq.description,
         lang,
         path: '/faq',
+        image: ogImage('faq'),
     });
 }
 

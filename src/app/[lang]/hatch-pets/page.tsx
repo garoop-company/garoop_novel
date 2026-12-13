@@ -1,5 +1,5 @@
 import { locales, Locale } from '@/locales';
-import { generateLocalizedMetadata, JA_ONLY } from '@/lib/seo';
+import { generateLocalizedMetadata, JA_ONLY, ogImage } from '@/lib/seo';
 import { fetchHatchPetIndex, type HatchPetIndexEntry } from '@/lib/hatch-pets';
 import HatchPetSelector from '@/components/hatch-pet/HatchPetSelector';
 
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     lang,
     path: '/hatch-pets',
     availableLocales: JA_ONLY,
-    image: '/images/dramas/garuchan/portrait.webp',
+    image: ogImage('hatch-pets'),
   });
 }
 

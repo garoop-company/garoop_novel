@@ -4,6 +4,18 @@ import { localizePath } from './locale-path';
 
 export const SITE_URL = 'https://novel.garoop.jp';
 
+/** SNS 共有用の画像（1200x630、public/og/<slug>.png）。scripts/make-og-images.py と scripts/og-images.json で作る。 */
+export const ogImage = (slug: string) => `${SITE_URL}/og/${slug}.png`;
+
+/** 共有画像が無いページで使う画像（トップページのもの）。 */
+const DEFAULT_OG_IMAGE = ogImage('home');
+
+/** og:image の中身。自前の共有画像（/og/）なら大きさも付ける（記事の見出し画像などは大きさがまちまちなので付けない）。 */
+export function ogImageEntry(image: string, alt: string) {
+    const url = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+    return url.startsWith(`${SITE_URL}/og/`) ? { url, width: 1200, height: 630, alt } : { url, alt };
+}
+
 interface SEOOptions {
     title: string;
     description: string;
@@ -32,7 +44,7 @@ export function generateLocalizedMetadata({
     description,
     lang,
     path,
-    image = 'https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-novel-1200x630.png',
+    image = DEFAULT_OG_IMAGE,
     type = 'website',
     novelId,
     page,
@@ -71,12 +83,7 @@ export function generateLocalizedMetadata({
             description,
             url: absoluteUrl,
             siteName: 'Garoop Novel',
-            images: [
-                {
-                    url: image.startsWith('http') ? image : `${SITE_URL}${image}`,
-                    alt: title,
-                },
-            ],
+            images: [ogImageEntry(image, title)],
             locale: localeMeta[canonicalLang].ogLocale,
             type,
         },
@@ -84,7 +91,7 @@ export function generateLocalizedMetadata({
             card: 'summary_large_image',
             title,
             description,
-            images: [image.startsWith('http') ? image : `${SITE_URL}${image}`],
+            images: [ogImageEntry(image, title)],
         },
     };
 }
