@@ -1,287 +1,68 @@
 {
   "out": "../public/og",
-  "logo": {
-    "icon": "../public/icon-512.png",
-    "text": "Garoop Novel",
-    "from": "#c8862a",
-    "to": "#e0a84a"
-  },
+  "name": "Garoop Novel",
+  "bg": "#f6e4c9",
+  "accent": "#95551a",
   "images": [
     {
       "slug": "home",
-      "bg": "#f7e8c8",
-      "accent": "#a8661c",
-      "kicker": "GAROOP NOVEL",
       "title": "AIが綴る物語",
-      "sub": "坂の街と、机の灯りと、\nページをめくる指先のための\n小さな文庫",
-      "url": "novel.garoop.jp",
-      "bubble": "おはなし よもう！",
-      "extras": [
-        {
-          "img": "hatch-pet:mimiru",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:coamo",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:penpoyo",
-          "h": 100,
-          "x": 700,
-          "y": 470
-        },
-        {
-          "img": "hatch-pet:rakopi",
-          "h": 100,
-          "x": 1085,
-          "y": 470
-        }
-      ]
+      "sub": "眠る前のひとときに、もう一話。\n小さな文庫で、お気に入りの一冊を。",
+      "url": "novel.garoop.jp"
     },
     {
       "slug": "novels",
-      "bg": "#f3e3cf",
-      "accent": "#9a5a2a",
-      "kicker": "TONIGHT'S SHELF",
       "title": "今宵の書架",
-      "sub": "生成AIが綴った小説が\nずらりと並ぶ本棚\n気になる一冊をどうぞ",
-      "url": "novel.garoop.jp/novels",
-      "bubble": "どれから よむ？",
-      "extras": [
-        {
-          "img": "hatch-pet:fenemimi",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:moyarin",
-          "h": 100,
-          "x": 1085,
-          "y": 470
-        }
-      ]
+      "sub": "生成AIが綴った小説が並ぶ本棚。\n気になる一冊を開いてみませんか。",
+      "url": "novel.garoop.jp/novels"
     },
     {
       "slug": "dramas",
-      "bg": "#e3e1ef",
-      "accent": "#5a4a9a",
-      "kicker": "DRAMA",
       "title": "ドラマ劇場",
-      "sub": "ガルちゃん主演の本格スパイ劇\n「スパイ・ガルーン」を\nアニメーションで楽しもう",
-      "url": "novel.garoop.jp/dramas",
-      "bubble": "ミッション かいし！",
-      "extras": [
-        {
-          "img": "hatch-pet:garuchan-spy",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:nyacoco",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:reopon",
-          "h": 100,
-          "x": 700,
-          "y": 470
-        }
-      ]
+      "sub": "ガルちゃんが主役のスパイ劇\n「スパイ・ガルーン」をアニメで楽しもう。",
+      "url": "novel.garoop.jp/dramas"
     },
     {
       "slug": "videos",
-      "bg": "#ffe3dc",
-      "accent": "#d0533a",
-      "kicker": "FEATURED VIDEOS",
       "title": "厳選動画",
-      "sub": "Garoop Novel が\nおすすめする動画を\nまとめてお届けします",
-      "url": "novel.garoop.jp/videos",
-      "bubble": "いっしょに みよう！",
-      "extras": [
-        {
-          "img": "hatch-pet:pochimaru",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:quokoro",
-          "h": 100,
-          "x": 700,
-          "y": 470
-        }
-      ]
+      "sub": "Garoop Novelがおすすめする動画を\nまとめてご紹介します。",
+      "url": "novel.garoop.jp/videos"
     },
     {
       "slug": "hatch-pets",
-      "bg": "#ffe6ef",
-      "accent": "#d94c82",
-      "kicker": "HATCH PETS",
       "title": "ハッチペット",
-      "sub": "ガルちゃんたちが動き出す\n待機・ジャンプ・手をふる…\n動きを楽しむアニメ図鑑",
-      "url": "novel.garoop.jp/hatch-pets",
-      "bubble": "なかまが いっぱい！",
-      "extras": [
-        {
-          "img": "hatch-pet:panmaru",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:uparuru",
-          "h": 95,
-          "x": 1075,
-          "y": 305
-        },
-        {
-          "img": "hatch-pet:okapipi",
-          "h": 105,
-          "x": 700,
-          "y": 470
-        },
-        {
-          "img": "hatch-pet:senmaru",
-          "h": 100,
-          "x": 1080,
-          "y": 470
-        }
-      ]
+      "sub": "手を振ったり、ジャンプしたり。\nガルちゃんとなかまたちの動く図鑑です。",
+      "url": "novel.garoop.jp/hatch-pets"
     },
     {
       "slug": "blog",
-      "bg": "#e4f1f7",
-      "accent": "#2a7fa8",
-      "kicker": "BLOG",
       "title": "ブログ",
-      "sub": "生成AI・物語・小説の\nニュースや、代表が\n考えたことを書いています",
-      "url": "novel.garoop.jp/blog",
-      "bubble": "よんでみてね！",
-      "extras": [
-        {
-          "img": "hatch-pet:suzupi",
-          "h": 100,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:kawarun",
-          "h": 100,
-          "x": 1085,
-          "y": 470
-        }
-      ]
+      "sub": "物語の作り方や生成AIの話題を、\n小説を書きたい人、読みたい人へ。",
+      "url": "novel.garoop.jp/blog"
     },
     {
       "slug": "faq",
-      "bg": "#ece4f5",
-      "accent": "#7a52b8",
-      "kicker": "FAQ",
       "title": "よくある質問",
-      "sub": "Garoop Novel の\n読み方や使い方について\nよくある質問にお答えします",
-      "url": "novel.garoop.jp/faq",
-      "bubble": "なんでも きいてね！",
-      "extras": [
-        {
-          "img": "hatch-pet:quokoro",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:chikurin",
-          "h": 100,
-          "x": 1085,
-          "y": 470
-        }
-      ]
+      "sub": "小説の読み方やサイトの使い方について、\nよくある質問にお答えします。",
+      "url": "novel.garoop.jp/faq"
     },
     {
       "slug": "area",
-      "bg": "#e0f2e6",
-      "accent": "#2d8a55",
-      "kicker": "AREA",
       "title": "地域から探す",
-      "sub": "47都道府県のどこからでも\nブラウザで読める\n生成AIの小説文庫です",
-      "url": "novel.garoop.jp/area",
-      "bubble": "きみの まちは どこ？",
-      "extras": [
-        {
-          "img": "hatch-pet:zomochi",
-          "h": 105,
-          "x": 690,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:tsunomaru",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:kooron",
-          "h": 95,
-          "x": 700,
-          "y": 470
-        }
-      ]
+      "sub": "全国どこからでも、ブラウザで読める\n生成AIの小さな文庫です。",
+      "url": "novel.garoop.jp/area"
     },
     {
       "slug": "about",
-      "bg": "#f5ead8",
-      "accent": "#a8661c",
-      "kicker": "ABOUT",
       "title": "運営者情報",
-      "sub": "Garoop Novel の目的や\n運営者について\nご紹介します",
-      "url": "novel.garoop.jp/about",
-      "bubble": "よろしくね！",
-      "extras": [
-        {
-          "img": "hatch-pet:bintoro",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:mimiru",
-          "h": 100,
-          "x": 700,
-          "y": 470
-        }
-      ]
+      "sub": "小さな文庫をつくった理由と、\n運営する会社をご紹介します。",
+      "url": "novel.garoop.jp/about"
     },
     {
       "slug": "contact",
-      "bg": "#fbe4e0",
-      "accent": "#c4504a",
-      "kicker": "CONTACT",
       "title": "お問い合わせ",
-      "sub": "Garoop Novel への\nご意見・ご質問は\nこちらからどうぞ",
-      "url": "novel.garoop.jp/contact",
-      "bubble": "おまちしてます！",
-      "extras": [
-        {
-          "img": "hatch-pet:coamo",
-          "h": 105,
-          "x": 1085,
-          "y": 300
-        },
-        {
-          "img": "hatch-pet:penpoyo",
-          "h": 100,
-          "x": 700,
-          "y": 470
-        }
-      ]
+      "sub": "作品のご感想やサイトへのご要望を\nお聞かせください。",
+      "url": "novel.garoop.jp/contact"
     }
   ]
 }
