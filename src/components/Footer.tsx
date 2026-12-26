@@ -45,6 +45,12 @@ export default function Footer({ lang = 'ja' }: FooterProps) {
                         <Link href={pg('/contact')} className="hover:text-amber-200 transition-colors">
                             {dict.common.contact}
                         </Link>
+                        <a href="https://www.garoop.jp/" target="_blank" rel="noopener" className="hover:text-amber-200 transition-colors">
+                            {lang === 'ja' ? '運営会社' : 'Company'}
+                        </a>
+                        <a href="https://note.com/garoop_company" target="_blank" rel="noopener" className="hover:text-amber-200 transition-colors">
+                            {lang === 'ja' ? '公式note' : 'Official note'}
+                        </a>
                         {lang === 'ja' && (
                             <Link href="/area" className="hover:text-amber-200 transition-colors">
                                 地域から探す
